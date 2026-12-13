@@ -16,7 +16,8 @@ Dosen Pengampu: Kukuh Muhammad, M.T.
 
 Sistem Informasi Laundry adalah aplikasi web untuk mencatat transaksi
 laundry, mulai dari data pelanggan dan layanan, transaksi dengan beberapa
-layanan sekaligus, status pengerjaan, sampai riwayat transaksi.
+layanan sekaligus, status pengerjaan, riwayat transaksi, hingga pengelolaan
+profil petugas.
 
 ## Teknologi
 
@@ -28,7 +29,8 @@ layanan sekaligus, status pengerjaan, sampai riwayat transaksi.
 ## Daftar Fitur
 
 - Login dan logout menggunakan session
-- Dashboard ringkasan data
+- Dashboard ringkasan data dan menu cepat
+- Profil petugas (ubah nama lengkap, username, dan password)
 - CRUD data pelanggan
 - CRUD data layanan
 - Pencarian data
@@ -43,6 +45,7 @@ layanan sekaligus, status pengerjaan, sampai riwayat transaksi.
 - Mengelola repository GitHub dan mengintegrasikan seluruh pekerjaan
 - Login dan logout dengan PHP Session
 - Dashboard
+- Halaman profil petugas (ubah data profil dan password)
 - Status pengerjaan laundry
 
 **Arkaan Badrika Apta**
@@ -68,7 +71,7 @@ layanan sekaligus, status pengerjaan, sampai riwayat transaksi.
 1. Jalankan Laragon, lalu klik **Start All** sampai Apache dan MySQL berstatus aktif.
 2. Clone repository ini ke folder `C:\laragon\www\`:
    ```
-   git clone https://github.com/[username]/pwd-kelompok[nomor]-laundry.git
+   git clone https://github.com/NBWT07/PROJECT_UAS_PWD.git project_laundry
    ```
    Atau unduh sebagai ZIP, lalu ekstrak ke `C:\laragon\www\`.
 3. Pastikan nama foldernya sesuai dengan alamat yang akan dibuka di langkah 4.
@@ -82,7 +85,7 @@ layanan sekaligus, status pengerjaan, sampai riwayat transaksi.
    `utf8mb4_general_ci`, lalu klik **Create**.
 4. Klik database `db_laundry_management` di panel kiri.
 5. Buka tab **Import**, klik **Choose File**, lalu pilih file
-   `database/db_laundry_management.sql` dari folder proyek.
+   `db_laundry_management (1).sql` dari folder utama proyek.
 6. Klik **Import** di bagian bawah halaman sampai muncul pesan sukses.
 7. Cek hasilnya. Di panel kiri harus ada 5 tabel: `user`, `pelanggan`,
    `layanan`, `transaksi`, dan `detail_transaksi`. Tabel `user` berisi
@@ -124,4 +127,4 @@ login.
 | `Table ... doesn't exist` | File SQL belum ter-import ke database yang benar. Ulangi Langkah 2, poin 4 sampai 6. |
 | Muncul daftar file atau halaman putih | Pastikan nama folder di alamat browser sama dengan nama folder di `C:\laragon\www\`, dan `index.php` ada di folder utama. |
 | Login selalu "Username atau password salah" | Tabel `user` kosong. Buka tab SQL di phpMyAdmin, lalu jalankan: `INSERT INTO user (nama_lengkap, username, password) VALUES ('Admin', 'admin', 'admin123');` |
-| Import gagal karena file terlalu besar atau error `CREATE DATABASE` | Hapus baris `CREATE DATABASE` dan `USE` di bagian atas file SQL, lalu import ke database yang sudah dibuat manual.
+| Import gagal karena file terlalu besar atau error `CREATE DATABASE` | Hapus baris `CREATE DATABASE` dan `USE` di bagian atas file SQL, lalu import ke database yang sudah dibuat manual. |
