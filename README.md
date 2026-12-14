@@ -8,9 +8,9 @@ Dosen Pengampu: Kukuh Muhammad, M.T.
 
 | Nama | NIM | Peran |
 | --- | --- | --- |
-| Naufal Basyirul Wafir Thoriq | [NIM] | Ketua / Project Manager |
-| Arkaan Badrika Apta | [NIM] | Anggota |
-| Kikit Anastasya | [NIM] | Anggota |
+| Naufal Basyirul Wafir Thoriq | [250302054] | Ketua / Project Manager |
+| Arkaan Badrika Apta | [250102037] | Anggota |
+| Kikit Anastasya | [250302047] | Anggota |
 
 ## Deskripsi Aplikasi
 
